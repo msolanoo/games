@@ -138,9 +138,8 @@
     {
       "activeOnly": true,
       "limit": {
-        "sat": 480,
-        "weekday": 240,
-        "weekend": null
+        "weekday": 120,
+        "weekend": 120
       },
       "match": [
         "discord",
