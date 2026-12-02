@@ -333,7 +333,7 @@
       "limit": {
         "sat": 450,
         "sun": 240,
-        "tue": 180,
+        "tue": 300,
         "weekday": 120,
         "weekend": 120
       },
