@@ -331,6 +331,7 @@
     {
       "activeOnly": true,
       "limit": {
+        "mon": 180,
         "sat": 450,
         "sun": 360,
         "weekday": 120,
