@@ -138,6 +138,7 @@
     {
       "activeOnly": true,
       "limit": {
+        "fri": 690,
         "weekday": 600,
         "weekend": 600
       },
