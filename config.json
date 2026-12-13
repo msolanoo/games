@@ -138,7 +138,7 @@
     {
       "activeOnly": true,
       "limit": {
-        "weekday": 240,
+        "weekday": 120,
         "weekend": 240
       },
       "match": [
@@ -403,7 +403,7 @@
     "wed": {
       "minutes": 0,
       "windows": [
-        "17:00-23:59"
+        "17:00-20:30"
       ]
     }
   },
