@@ -138,7 +138,6 @@
     {
       "activeOnly": true,
       "limit": {
-        "fri": 690,
         "sat": 720,
         "weekday": 600,
         "weekend": 600
@@ -333,11 +332,7 @@
     {
       "activeOnly": true,
       "limit": {
-        "mon": 180,
         "sat": 570,
-        "sun": 360,
-        "tue": 225,
-        "wed": 330,
         "weekday": 120,
         "weekend": 120
       },
@@ -371,7 +366,7 @@
     "fri": {
       "minutes": 180,
       "windows": [
-        "14:00-23:30"
+        "14:00-21:30"
       ]
     },
     "mon": {
@@ -389,13 +384,13 @@
     "sun": {
       "minutes": 120,
       "windows": [
-        "14:00-21:30"
+        "14:00-20:00"
       ]
     },
     "thu": {
       "minutes": 0,
       "windows": [
-        "17:00-22:00"
+        "17:00-20:30"
       ]
     },
     "tue": {
@@ -407,7 +402,7 @@
     "wed": {
       "minutes": 0,
       "windows": [
-        "17:00-23:59"
+        "17:00-20:30"
       ]
     }
   },
