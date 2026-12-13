@@ -332,7 +332,7 @@
     {
       "activeOnly": true,
       "limit": {
-        "sat": 690,
+        "sat": 930,
         "weekday": 120,
         "weekend": 120
       },
