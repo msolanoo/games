@@ -139,7 +139,7 @@
       "activeOnly": true,
       "limit": {
         "weekday": 120,
-        "weekend": 300
+        "weekend": 420
       },
       "match": [
         "discord",
@@ -332,7 +332,7 @@
       "activeOnly": true,
       "limit": {
         "sat": 450,
-        "sun": 300,
+        "sun": 420,
         "tue": 180,
         "weekday": 120,
         "weekend": 120
@@ -357,7 +357,7 @@
       ]
     }
   ],
-  "bonus": {"date": "2026-12-13", "minutes": 60},
+  "bonus": {"date": "2026-12-13", "minutes": 180},
   "childUser": "illai",
   "lockdown": false,
   "schedule": {
@@ -382,7 +382,7 @@
     "sun": {
       "minutes": 120,
       "windows": [
-        "14:00-20:00"
+        "14:00-21:00"
       ]
     },
     "thu": {
