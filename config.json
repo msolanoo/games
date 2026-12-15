@@ -331,6 +331,7 @@
     {
       "activeOnly": true,
       "limit": {
+        "mon": 240,
         "sat": 450,
         "sun": 480,
         "tue": 180,
@@ -357,7 +358,10 @@
       ]
     }
   ],
-  "bonus": {"date": "2026-12-13", "minutes": 240},
+  "bonus": {
+    "date": "2026-12-13",
+    "minutes": 240
+  },
   "childUser": "illai",
   "lockdown": false,
   "schedule": {
