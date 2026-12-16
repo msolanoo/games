@@ -359,8 +359,8 @@
     }
   ],
   "bonus": {
-    "date": "2026-12-15",
-    "minutes": 140
+    "date": "2026-12-16",
+    "minutes": 120
   },
   "childUser": "illai",
   "lockdown": false,
@@ -404,7 +404,7 @@
     "wed": {
       "minutes": 0,
       "windows": [
-        "17:00-20:30"
+        "13:00-15:30"
       ]
     }
   },
