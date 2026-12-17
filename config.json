@@ -138,6 +138,7 @@
     {
       "activeOnly": true,
       "limit": {
+        "thu": 240,
         "wed": 240,
         "weekday": 120,
         "weekend": 480
@@ -335,6 +336,7 @@
         "mon": 240,
         "sat": 450,
         "sun": 480,
+        "thu": 240,
         "tue": 180,
         "wed": 240,
         "weekday": 120,
@@ -361,8 +363,8 @@
     }
   ],
   "bonus": {
-    "date": "2026-12-16",
-    "minutes": 300
+    "date": "2026-12-17",
+    "minutes": 120
   },
   "childUser": "illai",
   "lockdown": false,
