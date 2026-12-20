@@ -365,8 +365,8 @@
     }
   ],
   "bonus": {
-    "date": "2026-12-19",
-    "minutes": 180
+    "date": "2026-12-20",
+    "minutes": 60
   },
   "childUser": "illai",
   "lockdown": false,
