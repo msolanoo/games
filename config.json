@@ -139,9 +139,6 @@
       "activeOnly": true,
       "limit": {
         "fri": 280,
-        "mon": 120,
-        "sat": 480,
-        "sun": 480,
         "thu": 240,
         "tue": 240,
         "wed": 240,
@@ -338,12 +335,12 @@
     {
       "activeOnly": true,
       "limit": {
-        "fri": 240,
+        "fri": 280,
         "mon": 240,
-        "sat": 240,
-        "sun": 240,
+        "sat": 450,
+        "sun": 480,
         "thu": 240,
-        "tue": 240,
+        "tue": 300,
         "wed": 240,
         "weekday": 120,
         "weekend": 120
@@ -369,8 +366,8 @@
     }
   ],
   "bonus": {
-    "date": "2026-12-23",
-    "minutes": 600
+    "date": "2026-12-22",
+    "minutes": 240
   },
   "childUser": "illai",
   "lockdown": false,
@@ -378,43 +375,43 @@
     "fri": {
       "minutes": 180,
       "windows": [
-        "14:00-22:30"
+        "14:00-23:59"
       ]
     },
     "mon": {
       "minutes": 0,
       "windows": [
-        "16:00-21:00"
+        "11:00-21:00"
       ]
     },
     "sat": {
       "minutes": 120,
       "windows": [
-        "12:00-22:30"
+        "12:00-23:30"
       ]
     },
     "sun": {
       "minutes": 120,
       "windows": [
-        "13:00-21:00"
+        "13:00-22:30"
       ]
     },
     "thu": {
       "minutes": 0,
       "windows": [
-        "16:00-22:00"
+        "16:30-22:00"
       ]
     },
     "tue": {
       "minutes": 0,
       "windows": [
-        "16:00-22:30"
+        "13:30-22:30"
       ]
     },
     "wed": {
       "minutes": 0,
       "windows": [
-        "12:00-23:59"
+        "13:00-20:00"
       ]
     }
   },
