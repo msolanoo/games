@@ -138,12 +138,12 @@
     {
       "activeOnly": true,
       "limit": {
-        "fri": 280,
-        "thu": 360,
-        "tue": 240,
-        "wed": 240,
-        "weekday": 120,
-        "weekend": 480
+        "fri": 660,
+        "thu": 660,
+        "tue": 660,
+        "wed": 660,
+        "weekday": 660,
+        "weekend": 660
       },
       "match": [
         "discord",
@@ -335,15 +335,15 @@
     {
       "activeOnly": true,
       "limit": {
-        "fri": 280,
-        "mon": 240,
-        "sat": 450,
-        "sun": 480,
-        "thu": 360,
-        "tue": 300,
-        "wed": 240,
-        "weekday": 120,
-        "weekend": 120
+        "fri": 660,
+        "mon": 660,
+        "sat": 660,
+        "sun": 660,
+        "thu": 660,
+        "tue": 660,
+        "wed": 660,
+        "weekday": 660,
+        "weekend": 660
       },
       "match": [
         "chrome",
@@ -367,49 +367,49 @@
   ],
   "bonus": {
     "date": "2026-12-24",
-    "minutes": 240
+    "minutes": 660
   },
   "childUser": "illai",
   "lockdown": false,
   "schedule": {
     "fri": {
-      "minutes": 180,
+      "minutes": 660,
       "windows": [
         "14:00-23:59"
       ]
     },
     "mon": {
-      "minutes": 0,
+      "minutes": 660,
       "windows": [
         "11:00-21:00"
       ]
     },
     "sat": {
-      "minutes": 120,
+      "minutes": 660,
       "windows": [
         "12:00-23:30"
       ]
     },
     "sun": {
-      "minutes": 120,
+      "minutes": 660,
       "windows": [
         "13:00-22:30"
       ]
     },
     "thu": {
-      "minutes": 0,
+      "minutes": 660,
       "windows": [
         "13:15-23:59"
       ]
     },
     "tue": {
-      "minutes": 0,
+      "minutes": 660,
       "windows": [
         "13:30-22:30"
       ]
     },
     "wed": {
-      "minutes": 0,
+      "minutes": 660,
       "windows": [
         "13:00-20:00"
       ]
