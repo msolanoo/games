@@ -138,12 +138,12 @@
     {
       "activeOnly": true,
       "limit": {
-        "fri": 280,
-        "thu": 360,
-        "tue": 240,
-        "wed": 240,
-        "weekday": 120,
-        "weekend": 480
+        "fri": 720,
+        "thu": 720,
+        "tue": 720,
+        "wed": 720,
+        "weekday": 720,
+        "weekend": 720
       },
       "match": [
         "discord",
