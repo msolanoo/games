@@ -363,26 +363,11 @@
       "paths": [
         "*\\Tor Browser\\*"
       ]
-    },
-    {
-      "activeOnly": true,
-      "limit": {
-        "weekday": null,
-        "weekend": null
-      },
-      "match": [
-        "deadlock-mod-manager"
-      ],
-      "mode": "scheduled",
-      "name": "Deadlock Mod Manager",
-      "paths": [
-        "*\\deadlock-mod-manager*"
-      ]
     }
   ],
   "bonus": {
     "date": "2026-12-24",
-    "minutes": 360
+    "minutes": 240
   },
   "childUser": "illai",
   "lockdown": false,
