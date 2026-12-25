@@ -363,6 +363,21 @@
       "paths": [
         "*\\Tor Browser\\*"
       ]
+    },
+    {
+      "activeOnly": true,
+      "limit": {
+        "weekday": null,
+        "weekend": null
+      },
+      "match": [
+        "deadlock-mod-manager"
+      ],
+      "mode": "scheduled",
+      "name": "Deadlock Mod Manager",
+      "paths": [
+        "*\\deadlock-mod-manager*"
+      ]
     }
   ],
   "bonus": {
