@@ -138,10 +138,6 @@
     {
       "activeOnly": true,
       "limit": {
-        "fri": 280,
-        "thu": 360,
-        "tue": 240,
-        "wed": 240,
         "weekday": 120,
         "weekend": 480
       },
@@ -335,13 +331,6 @@
     {
       "activeOnly": true,
       "limit": {
-        "fri": 280,
-        "mon": 240,
-        "sat": 450,
-        "sun": 480,
-        "thu": 360,
-        "tue": 300,
-        "wed": 240,
         "weekday": 120,
         "weekend": 120
       },
@@ -365,10 +354,7 @@
       ]
     }
   ],
-  "bonus": {
-    "date": "2026-12-24",
-    "minutes": 240
-  },
+  "bonus": {"date": "", "minutes": 0},
   "childUser": "illai",
   "lockdown": false,
   "schedule": {
