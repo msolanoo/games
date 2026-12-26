@@ -139,14 +139,11 @@
       "activeOnly": true,
       "limit": {
         "fri": 280,
-        "mon": 120,
-        "sat": 480,
-        "sun": 480,
         "thu": 360,
         "tue": 240,
         "wed": 240,
-        "weekday": 660,
-        "weekend": 660
+        "weekday": 120,
+        "weekend": 480
       },
       "match": [
         "discord",
@@ -345,8 +342,8 @@
         "thu": 360,
         "tue": 300,
         "wed": 240,
-        "weekday": 660,
-        "weekend": 660
+        "weekday": 120,
+        "weekend": 120
       },
       "match": [
         "chrome",
@@ -369,50 +366,50 @@
     }
   ],
   "bonus": {
-    "date": "2026-12-25",
-    "minutes": 120
+    "date": "2026-12-24",
+    "minutes": 240
   },
   "childUser": "illai",
   "lockdown": false,
   "schedule": {
     "fri": {
-      "minutes": 660,
+      "minutes": 180,
       "windows": [
-        "13:00-23:59"
+        "14:00-23:59"
       ]
     },
     "mon": {
-      "minutes": 660,
+      "minutes": 0,
       "windows": [
         "11:00-21:00"
       ]
     },
     "sat": {
-      "minutes": 660,
+      "minutes": 120,
       "windows": [
         "12:00-23:30"
       ]
     },
     "sun": {
-      "minutes": 660,
+      "minutes": 120,
       "windows": [
         "13:00-22:30"
       ]
     },
     "thu": {
-      "minutes": 660,
+      "minutes": 0,
       "windows": [
         "13:15-23:59"
       ]
     },
     "tue": {
-      "minutes": 660,
+      "minutes": 0,
       "windows": [
         "13:30-22:30"
       ]
     },
     "wed": {
-      "minutes": 660,
+      "minutes": 0,
       "windows": [
         "13:00-20:00"
       ]
